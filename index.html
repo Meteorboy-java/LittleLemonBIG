@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Little Lemon</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <img src = "YellowLine.png" alt = "Little Lemon Logo" class="logo">
+    </header>
+    <nav class="navigation">
+        <ul class="nav-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Reservations</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="articles-grid">
+            <article>
+                <div class="bestseller-tag">
+                    <span class="bestseller-label">Bestseller</span>
+                    <img src="greek salad.webp" alt="Greek Salad" class="bestseller-img">
+                    <div class="bestseller-info">
+                        <span class="bestseller-cost">$10</span>
+                        <div class="bestseller-desc-box">
+                            <p class="bestseller-desc">
+                                Greek Salad: Crisp lettuce, juicy tomatoes, cucumbers, olives, and feta cheese tossed in our signature olive oil dressing.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article>
+                <div class="bestseller-tag">
+                    <span class="bestseller-label">Special</span>
+                    <img src="bruschetta.b0415dd9cd625aa27e44.jpeg" alt="Bruschetta" class="bestseller-img">
+                    <div class="bestseller-info">
+                        <span class="bestseller-cost">$15</span>
+                        <div class="bestseller-desc-box">
+                            <p class="bestseller-desc">
+                                Bruschetta: Grilled bread topped with fresh tomatoes, garlic, basil, and a drizzle of olive oil.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article>
+                <div class="bestseller-tag">
+                    <span class="bestseller-label">Weekly Special</span>
+                    <img src="lemon-dessert2.png" alt="Lemon Dessert" class="bestseller-img">
+                    <div class="bestseller-info">
+                        <span class="bestseller-cost">$5</span>
+                        <div class="bestseller-desc-box">
+                            <p class="bestseller-desc">
+                                Lemon Dessert: A tangy and sweet lemon treat with a creamy texture, topped with fresh whipped cream and zest.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article>
+                <div class="bestseller-tag">
+                    <span class="bestseller-label">Our New Menu</span>
+                    <img src="NewMenu.jpg" alt="New Menu" class="bestseller-img">
+                    <div class="bestseller-info">
+                        <div class="bestseller-desc-box">
+                            <p class="bestseller-desc">
+                                Explore our new menu featuring a variety of delicious dishes crafted with fresh ingredients. Enjoy a unique dining experience!
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article>
+                <div class="bestseller-tag">
+                    <span class="bestseller-label">Book a Table</span>
+                    <img src="Table.jpg" alt="Book a Table" class="bestseller-img">
+                    <div class="bestseller-info">
+                        <span class="bestseller-cost">$25</span>
+                        <div class="bestseller-desc-box">
+                            <p class="bestseller-desc">
+                                Reserve your table now and enjoy a cozy atmosphere with excellent service. Perfect for family gatherings and celebrations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article>
+                <div class="bestseller-tag">
+                    <span class="bestseller-label">Opening Hours</span>
+                    <img src="opening_hours.webp" alt="Opening Hours" class="bestseller-img">
+                    <div class="bestseller-info">
+                        <span class="bestseller-cost">See Details</span>
+                        <div class="bestseller-desc-box">
+                            <p class="bestseller-desc">
+                                Mon - Fri: 2pm - 10pm<br>
+                                Sat: 2pm - 11pm<br>
+                                Sun: 2pm - 9pm
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <main>
+            <!-- Main content goes here -->
+        </main>
+        <footer style="display: flex; align-items: center; justify-content: space-between; padding: 1rem 2vw; background: #fefcdd;">
+            <img src="YellowStamp.png" alt="Little Lemon Stamp Logo" style="height: 48px; width: auto;">
+            <p style="margin-left: auto; font-size: 1.1rem;">&copy; 2025 Little Lemon</p>
+        </footer>
+        <script>
+            window.addEventListener('scroll', function() {
+                const logo = document.querySelector('.logo');
+                if (window.scrollY > 50) {
+                    logo.classList.add('small');
+                } else {
+                    logo.classList.remove('small');
+                }
+            });
+        </script>
+    </body>
+    </html>

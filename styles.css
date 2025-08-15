@@ -1,0 +1,183 @@
+* {
+
+    margin: 0.1vw;
+    padding: 0.2vw;
+    background-color: #fefde6;
+}
+/*
+yellow: #f4ce14
+green: #495e57
+light green: #fefcdd
+*/
+.header {
+    display: flex;
+    align-items: center;      /* Center logo vertically */
+    justify-content: center;  /* Center logo horizontally */
+    padding: 0;
+    background-color: #fefcdd;
+    transition: all 0.3s ease;
+    height: 25vh;             /* Fill top part of viewport */
+    width: 100vw;             /* Full width */
+    box-sizing: border-box;
+    transform: scale(1);
+    transition: 0.6s ease-in-out;
+}
+
+.logo {
+    max-height: 80%;           /* Fill most of header height */
+    width: auto;               /* Maintain aspect ratio */
+    max-width: 90vw;
+    min-width: 100px;
+    transition: max-height 0.3s ease;
+    margin: 0;
+    display: block;
+}
+
+.header.small {
+    height: 10vh;             /* Shrink header on scroll */
+}
+.header.small .logo {
+    max-height: 60%;           /* Shrink logo proportionally, keep aspect ratio */
+}
+.header:hover{
+    transform: scale(1.05);    /* Slightly enlarge header on hover */
+    transition: 0.9s ease-in-out;
+}
+.navigation {
+    display: flex;
+    justify-content: center;
+    background-color: #495e57;
+
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 2vw; /* Space between the items */
+    background-color: #495e57;
+}
+
+.nav-list li  {
+    font-size: 4.5vw;
+    font-weight: 600;
+    padding: 1vw;
+    background-color: #495e57;
+}
+
+.nav-list li a {
+    color: #f4ce14;
+    background-color: #495e57;
+    text-decoration: none;  
+    transform: color(1);
+    transition: 0.3s;  
+}
+
+.nav-list li,
+.nav-list li a {
+    transition: background 0.25s cubic-bezier(0.4,0,0.2,1), color 0.25s cubic-bezier(0.4,0,0.2,1), box-shadow 0.25s cubic-bezier(0.4,0,0.2,1);
+}
+
+.nav-list li:hover,
+.nav-list li a:hover {
+    color: #fffbe6;
+    background-color: #f4ce14;
+    box-shadow: 0 2px 12px rgba(244,206,20,0.15);
+    border-radius: 8px;
+    transition: background 0.25s cubic-bezier(0.4,0,0.2,1), color 0.25s cubic-bezier(0.4,0,0.2,1), box-shadow 0.25s cubic-bezier(0.4,0,0.2,1);
+}
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+    padding: 0 1rem;
+}
+.articles-grid article {
+    background: #fffbe6;
+    border-radius: 8px;
+    padding: 1rem;
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    box-sizing: border-box;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.articles-grid article:hover {
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+    transform: translateY(-10px);
+    transition: box-shadow 0.4s cubic-bezier(0.4,0,0.2,1), transform 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+
+.bestseller-tag {
+    background: #f4ce14;
+    border-radius: 8px;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+    height: 100%;                /* Fill parent article */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+}
+
+.bestseller-label {
+    background: #495e57;
+    color: #fffbe6;
+    font-weight: bold;
+    padding: 0.3rem 0.8rem;
+    border-radius: 12px;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+}
+
+.bestseller-img {
+    width: 100%;
+    max-width: 260px;
+    height: 180px;
+    border-radius: 16px;
+    margin-bottom: 0.8rem;
+    object-fit: cover;      /* Crop and fit image */
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bestseller-info {
+    text-align: center;
+    background: #fffbe6;
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.bestseller-cost {
+    display: block;
+    font-size: 2.2rem;        /* Increased size */
+    color: #495e57;
+    font-weight: bold;
+    margin-bottom: 0.3rem;
+}
+
+.bestseller-desc-box {
+    background: #fffbe6;
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    display: inline-block;
+    margin-top: 0.5rem;
+}
+
+.bestseller-desc {
+    font-size: 1.05rem;
+    color: #333;
+    margin: 0;
+}
